@@ -14,4 +14,3 @@ I’m interested in what happens after a model leaves the notebook. In my Python
 | --- | --- | --- |
 | [ChatPDF](https://github.com/AbirChakrabortty/ChatPdf) | Ask the included research paper how many attention heads it used. Open **View Source Chunks** to check the answer on the page. | Streamlit, LangChain, Chroma |
 | [AI Resume Analyzer](https://github.com/AbirChakrabortty/ai-resume_analyzer) | Compare a résumé with a job description, inspect the similarity score, and download feedback on skills and experience. | Python, Sentence Transformers, Groq |
-| [Sales Performance Dashboard](https://github.com/AbirChakrabortty/Sales-Performance-Analysis-Dashboard) | Explore retail revenue by year, department, and product category in one workbook. | Excel, PivotTables |
