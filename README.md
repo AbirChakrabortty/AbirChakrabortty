@@ -12,5 +12,5 @@ I’m interested in what happens after a model leaves the notebook. In my Python
 
 | Project | What you can do with it | Built with |
 | --- | --- | --- |
-| [ChatPDF](https://github.com/AbirChakrabortty/ChatPdf) | Ask the included research paper how many attention heads it used. Open **View Source Chunks** to check the answer on the page. | Streamlit, LangChain, Chroma |
+| [ChatPDF](https://github.com/AbirChakrabortty/ChatPdf) | Ask the included research paper how many attention heads it used. Open **View Source Chunks** to check the answer on the page. | Python, Streamlit, LangChain, pypdf, Hugging Face embeddings (Sentence Transformers), ChromaDB, Qwen via Groq |
 | [AI Resume Analyzer](https://github.com/AbirChakrabortty/ai-resume_analyzer) | Compare a résumé with a job description, inspect the similarity score, and download feedback on skills and experience. | Python, Sentence Transformers, Groq |
